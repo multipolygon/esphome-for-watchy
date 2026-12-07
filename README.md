@@ -177,8 +177,6 @@ Intentionally, this project does not include any on-watch user settings screens 
 
 ### Buttons
 
-<!-- <img src="doc/buttons.jpeg" style="width: 240px; max-width: 95vw; max-height: 95vh" /> -->
-
 #### Upper Left :: Power/Home
 
 - Press: Power On / Silence Alarm
