@@ -1,12 +1,12 @@
 # ESP32 EPaper Smart-Watch
 
-- Firmware for Watchy v3 and v2
+- This was a hobby project, for fun, before AI coding agents.
+- Firmware for Watchy v3 and v2 PCBs
 - Based on the ESPHome Arduino framework.
 
 ## Main Features
 
 <div style="text-align: center;">
-<img src="doc/mods/wrist-side-profile.jpeg" style="width: 180px; max-width: 95vw; max-height: 95vh" />
 <img src="doc/agenda/next-event.jpeg" style="width: 240px; max-width: 95vw; max-height: 95vh" />
 <img src="doc/agenda/event-notification.jpeg" style="width: 240px; max-width: 95vw; max-height: 95vh" />
 <img src="doc/menu.jpeg" style="width: 240px; max-width: 95vw; max-height: 95vh" />
@@ -124,39 +124,11 @@ These are useful for wall-mounting older/spare Watchy modules:
 <img src="doc/faces/4.jpeg" style="width: 240px; max-width: 95vw; max-height: 95vh" />
 </div>
 
-## QR Code Contact Card / ID Badge
-
-You know... just in case you accidentally find yourself at a meet-up or conference without a phone, tablet or business card and can't remember your own email or website addresses, don't panic, you have your watch!
-
-([vCard](https://nfraprado.net/post/vcard-rss-as-an-alternative-to-social-media.html) is neat because your information can be scanned directly in to the recipients ~~rolodex~~ contacts app when wifi or internet is unavailable.)
-
-vCard, Website and RSS URL can be set in `secrets.yaml`.
-
-<div style="text-align: center;">
-<img src="doc/qr-vcard.jpeg" title="vCard" style="width: 240px; max-width: 95vw; max-height: 95vh" />
-<img src="doc/qr-web.jpeg" title="Website" style="width: 240px; max-width: 95vw; max-height: 95vh" />
-</div>
-
 ## The Watch
 
-### Watchy hardware v3 - NEW 2024!
+### Watchy hardware v3 (2024)
 
 - Watchy v3: [./watchy-v3.yaml](./watchy-v3.yaml)
-
-Update: New (2024) v3 module arrived via [Mouser Electronics](https://au.mouser.com/ProductDetail/SQFMI/SQFMI-WATCHY-10?qs=DRkmTr78QARN9VSJRzqRxw%3D%3D). It has hardware changes including ESP32-S3, RTC and [rearranged pins](https://github.com/sqfmi/Watchy/compare/667d86737dd3dcedf67d83cf69553b28f4e1f38b..master).
-
-<div style="text-align: center;">
-<img src="doc/mods/wrist-side-profile.jpeg" style="width: 240px; max-width: 95vw; max-height: 95vh" />
-</div>
-
-<div style="text-align: center;">
-<img src="doc/v3/01.jpeg" style="width: 240px; max-width: 95vw; max-height: 95vh" />
-<img src="doc/v3/02.jpeg" style="width: 240px; max-width: 95vw; max-height: 95vh" />
-<img src="doc/v3/03.jpeg" style="width: 240px; max-width: 95vw; max-height: 95vh" />
-<img src="doc/v3/04.jpeg" style="width: 240px; max-width: 95vw; max-height: 95vh" />
-<img src="doc/v3/05.jpeg" style="width: 240px; max-width: 95vw; max-height: 95vh" />
-<img src="doc/v3/06.jpeg" style="width: 240px; max-width: 95vw; max-height: 95vh" />
-</div>
 
 ### Watchy hardware v2
 
@@ -336,29 +308,6 @@ Create an automation:
 [./automations/watchy-weather.yaml](./automations/watchy-weather.yaml)
 
 <https://www.home-assistant.io/integrations/calendar/#action-calendarget_events>
-
-## Watchy Hardware Mods
-
-_Disclaimer: This following is not advice._
-
-I have had the USB socket break off a previous watch so I added epoxy glue around edges of socket and battery clip to secure them.
-
-Then I painted the back electronic components with silicone to keep dry and clean.
-
-<div style="text-align: center;">
-<img src="doc/mods/silicone.jpeg" style="width: 240px; max-width: 95vw; max-height: 95vh" />
-</div>
-
-I discarded the huge, clumsy watch case that comes in the box! Threading a Garmin Fenix band through the Watchy PCB slots, I attached the battery to the band under the wrist area. This resulted in a hidden battery and thin watch profile.
-
-<div style="text-align: center;">
-<img src="doc/mods/full-band.jpeg" style="width: 240px; max-width: 95vw; max-height: 95vh" />
-<img src="doc/mods/battery-ductape.jpeg" style="width: 240px; max-width: 95vw; max-height: 95vh" />
-<img src="doc/mods/battery-ductape-2.jpeg" style="width: 240px; max-width: 95vw; max-height: 95vh" />
-<img src="doc/mods/strap-outside.jpeg" style="width: 240px; max-width: 95vw; max-height: 95vh" />
-<img src="doc/mods/band-side-view.jpeg" style="width: 240px; max-width: 95vw; max-height: 95vh" />
-<img src="doc/mods/wrist-side-profile.jpeg" style="width: 240px; max-width: 95vw; max-height: 95vh" />
-</div>
 
 ## Patched ESPHome ePaper Component
 
